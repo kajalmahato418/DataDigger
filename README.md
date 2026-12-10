@@ -36,16 +36,16 @@
 
 1. 📥 **Install MySQL** and MySQL Workbench on your system.
 2. 📂 **Download** the project files (`data.sql`, `output.txt`, `README.md`) and keep them in one folder, then open that folder in your terminal.
-   ```bash
+   ```
    cd Data-Digger
    ```
 3. 🐬 **Open MySQL** (Workbench or command line) and log in.
 4. 🗄️ **Create the database** (if it doesn't exist).
-   ```sql
+   ```
    CREATE DATABASE DataDigger;
    ```
 5. ▶️ **Run the SQL file.**
-   ```bash
+   ```
    mysql -u root -p < data.sql
    ```
    Or open `data.sql` in MySQL Workbench and click the ⚡ Execute button.
@@ -59,17 +59,11 @@
 
 ## 📁 Project Structure
 ```
-📦 Data-Digger
  ┣ 📜 data.sql      → All SQL queries (tables, inserts, CRUD, aggregates)
  ┣ 📄 output.txt    → Output of the executed queries
  ┗ 📘 README.md     → Project documentation
 ```
 
----
-
-## 📤 Output
-
----
 
 ## 👩‍💻 Author
 **Kajal Mahato**
